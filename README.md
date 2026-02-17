@@ -1,2 +1,2 @@
-# Proyecto-Base-Programaci-n-II-
+# Proyecto-Base-Programacion-II-
 Proyecto segundo corte Programación II
